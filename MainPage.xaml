@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="Shaunebu.MAUI.ThemeManager.Client.MainPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="30,0" Spacing="25">
+            <Label Text="Hello" TextColor="{DynamicResource TextColor}" />
+            <Button Background="{DynamicResource PrimaryBrush}" Text="Click" />
+
+
+
+            <Label BackgroundColor="{DynamicResource BackgroundColor}" Text="Theme" />
+            <Button Clicked="OnSystem" Text="System" />
+            <Button Clicked="OnLight" Text="Light" />
+            <Button Clicked="OnDark" Text="Dark" />
+            <Button Clicked="OnToggle" Text="Toggle" />
+            <Button Clicked="OnCustom" Text="Apply Custom" />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
